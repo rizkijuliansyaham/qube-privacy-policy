@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://devq.my.id/qube-privacy-policy/" />
   <title>Kebijakan Privasi — Qube</title>
   <style>
     :root {
@@ -122,13 +123,13 @@
 
       <h2>2. Ringkasan</h2>
       <div class="card">
-        Qube dirancang untuk dimainkan dengan tenang secara langsung <strong>di perangkat</strong> (<em>offline-first</em>), tanpa akun, tanpa login, tanpa iklan, tanpa Advertising ID (<code>AD_ID</code>), dan tanpa mengumpulkan data identitas pribadi pengguna.
+        Qube dirancang untuk dimainkan dengan tenang langsung <strong>di perangkat</strong> (<em>offline-first</em>), tanpa akun, tanpa login, dan tanpa mengumpulkan data identitas pribadi ke server kami. Iklan selingan yang ringan (Google AdMob) dan opsi <strong>Bebas Iklan Sementara</strong> hanya menggunakan layanan resmi Google.
       </div>
       <ul>
         <li>Game tidak memerlukan akun atau login.</li>
         <li>Kami tidak meminta nama, email, nomor telepon, alamat, foto, maupun identitas pribadi lainnya.</li>
-        <li>Game saat ini <strong>tidak menampilkan iklan</strong> dan tidak mengumpulkan Advertising ID (<code>AD_ID</code>) maupun izin Privacy Sandbox (<code>ACCESS_ADSERVICES_*</code>).</li>
-        <li>Kami tidak menjual atau membagikan data pengguna kepada pihak mana pun.</li>
+        <li>Game menampilkan iklan terbatas melalui <strong>Google AdMob</strong> (iklan selingan antar sesi &amp; iklan <em>rewarded</em> opsional untuk membuka jeda bebas iklan 30 menit atau 2 jam) yang dapat memproses Advertising ID (<code>AD_ID</code>) sesuai kebijakan Google.</li>
+        <li>Kami tidak menjual data pribadi pengguna kepada pihak mana pun.</li>
       </ul>
 
       <h2>3. Informasi yang Kami Kumpulkan</h2>
@@ -139,36 +140,40 @@
         <li>Pilihan ruangan 3D dan tipe Qube terakhir yang dipilih.</li>
         <li>Pilihan bahasa (Indonesia / Inggris).</li>
         <li>Pengaturan permainan: status suara latar ruangan (BGM), efek suara (SFX), bayangan 3D, efek cahaya, petunjuk peletakan (<em>Hint</em>), dan arah geser kamera (<em>Invert Orbit</em>).</li>
+        <li>Status lokal sisa waktu <strong>Mode Bebas Iklan Sementara</strong> dan penanda penggunaan harian paket 2 jam.</li>
       </ul>
       <p>Seluruh interaksi puzzle 3D (seperti memutar kamera, menggeser kepingan kayu, atau memutar kubus) diproses secara <em>real-time</em> di perangkat dan tidak pernah direkam maupun dikirim ke mana pun. Data lokal akan terhapus seluruhnya saat Game di-uninstall atau datanya dibersihkan.</p>
-      <p><strong>Data teknis yang diproses oleh layanan pihak ketiga.</strong> Pada build rilis produksi, layanan <strong>Firebase</strong> (<code>firebase_core</code>) dapat memproses informasi teknis perangkat secara terbatas — seperti merek/model perangkat, versi sistem operasi, versi aplikasi, dan alamat IP saat koneksi jaringan tersedia — semata-mata untuk inisialisasi layanan, menjaga stabilitas aplikasi, dan mencegah penyalahgunaan.</p>
+      <p><strong>Data teknis yang diproses oleh layanan pihak ketiga.</strong> Pada build rilis, layanan <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) dan <strong>Firebase</strong> (<code>firebase_core</code>) dapat memproses informasi teknis perangkat secara otomatis — seperti Advertising ID (<code>AD_ID</code>), merek/model perangkat, versi sistem operasi, versi aplikasi, interaksi iklan, dan alamat IP saat koneksi jaringan tersedia — semata-mata untuk penayangan iklan, pencegahan penipuan iklan, inisialisasi layanan, dan menjaga stabilitas aplikasi.</p>
 
       <h2>4. Izin Aplikasi dan Penggunaannya</h2>
       <ul>
         <li><strong>Getaran / Haptik</strong> — digunakan untuk memberikan umpan balik sentuhan halus saat memilih kepingan, memutar kubus, menjatuhkan kubus ke meja, atau saat peletakan tidak sesuai.</li>
-        <li><strong>Akses Internet</strong> — digunakan bila inisialisasi layanan Google/Firebase aktif pada build produksi atau ketika pemain membuka tautan eksternal.</li>
+        <li><strong>Akses Internet &amp; Advertising ID (<code>AD_ID</code>)</strong> — digunakan oleh Google AdMob untuk memuat iklan (termasuk iklan <em>rewarded</em> Mode Bebas Iklan) serta oleh Firebase Core untuk inisialisasi layanan pada build produksi.</li>
       </ul>
       <p>Seluruh aset 3D, tekstur, dan efek suara/ambience ruangan dimuat dan diputar secara lokal di perangkat. Game <strong>tidak</strong> mengakses kamera, mikrofon, lokasi GPS, kontak, galeri foto, penyimpanan eksternal bersama, maupun pesanmu.</p>
 
       <h2>5. Layanan Pihak Ketiga</h2>
-      <p>Pada build produksi, Qube menyertakan SDK inti resmi dari Google/Firebase:</p>
+      <p>Pada build produksi, Qube menyertakan SDK resmi berikut dari Google:</p>
       <ul>
+        <li><strong>Google AdMob (Google Mobile Ads SDK)</strong> — menayangkan iklan selingan antar sesi serta iklan <em>rewarded</em> opsional untuk membuka Mode Bebas Iklan sementara (30 menit / 2 jam).</li>
         <li><strong>Firebase Core (Google)</strong> — menyediakan konfigurasi dasar inisialisasi layanan Google/Firebase pada platform Android/iOS.</li>
       </ul>
       <ul>
         <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Cara Google Menggunakan Data Iklan (AdMob): <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
         <li>Privasi dan Keamanan Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
       </ul>
 
       <h2>6. Cara Kami Menggunakan Informasi</h2>
-      <p>Informasi yang diproses digunakan semata-mata untuk menjalankan permainan puzzle 3D di perangkat, menyimpan progres dan preferensi tampilan/audio milikmu secara lokal, serta menjaga kompatibilitas teknis aplikasi.</p>
+      <p>Informasi yang diproses digunakan semata-mata untuk menjalankan permainan puzzle 3D di perangkat, menyimpan progres dan preferensi tampilan/audio milikmu secara lokal, menayangkan iklan secara bertanggung jawab (termasuk mengaktifkan Mode Bebas Iklan pilihanmu), serta menjaga kompatibilitas teknis aplikasi.</p>
 
       <h2>7. Penyimpanan dan Keamanan</h2>
-      <p>Seluruh progres level dan pengaturan permainan disimpan secara lokal di penyimpanan privat perangkatmu. Komunikasi jaringan ke layanan pihak ketiga (bila aktif) menggunakan koneksi terenkripsi (HTTPS). Kami berupaya menjaga keamanan Game, namun tidak ada metode penyimpanan atau transmisi elektronik yang sepenuhnya bebas risiko.</p>
+      <p>Seluruh progres level dan pengaturan permainan disimpan secara lokal di penyimpanan privat perangkatmu. Komunikasi jaringan ke layanan pihak ketiga (Google AdMob &amp; Firebase) menggunakan koneksi terenkripsi (HTTPS). Kami berupaya menjaga keamanan Game, namun tidak ada metode penyimpanan atau transmisi elektronik yang sepenuhnya bebas risiko.</p>
 
       <h2>8. Pilihan dan Hakmu</h2>
       <ul>
         <li><strong>Mengelola pengaturan lokal</strong> — kamu dapat mengubah bahasa, audio latar, efek suara, bayangan, efek cahaya, hint, dan arah kamera kapan saja melalui menu Pengaturan di dalam Game.</li>
+        <li><strong>Mengelola personalisasi iklan</strong> — kamu dapat mereset atau menonaktifkan personalisasi Advertising ID kapan saja melalui Setelan perangkat (Android: <em>Setelan &gt; Google &gt; Iklan</em>; iOS: <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>).</li>
         <li><strong>Menghapus data lokal</strong> — hapus data Aplikasi melalui Setelan perangkat atau uninstall Game untuk menghapus seluruh progres dan preferensi lokal yang tersimpan di perangkat.</li>
         <li><strong>Hak atas data pribadi</strong> — sesuai hukum yang berlaku (seperti UU Pelindungan Data Pribadi di Indonesia dan GDPR di Eropa), kamu berhak meminta informasi, koreksi, atau penghapusan data. Karena kami tidak menyimpan data pribadi di server kami, sebagian besar pengaturan dapat langsung dikelola di perangkat, atau kamu dapat menghubungi kami untuk bantuan lebih lanjut.</li>
       </ul>
@@ -176,7 +181,7 @@
       <h2>9. Anak-anak (Usia 13+)</h2>
       <p>Qube ditujukan untuk pengguna berusia <strong>13 tahun ke atas</strong>. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak di bawah 13 tahun:</p>
       <ul>
-        <li>Game tidak menyediakan fitur pendaftaran akun, profil pengguna, maupun pelacakan perilaku lintas aplikasi.</li>
+        <li>Game tidak menyediakan fitur pendaftaran akun maupun profil pengguna.</li>
         <li>Jika kamu adalah orang tua atau wali dan meyakini anak di bawah 13 tahun telah mengirimkan informasi pribadi kepada kami, segera hubungi kami melalui email di bawah ini agar kami dapat menindaklanjutinya dengan cepat.</li>
       </ul>
 
@@ -185,7 +190,7 @@
 
       <h2>11. Hubungi Kami</h2>
       <p>Jika kamu, orang tua, atau wali memiliki pertanyaan tentang kebijakan privasi ini, hubungi:</p>
-      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a><br />Web: <a href="https://devq.my.id/qube-privacy-policy/" target="_blank" rel="noopener">https://devq.my.id/qube-privacy-policy/</a></p>
     </section>
 
     <!-- ===================== ENGLISH ===================== -->
@@ -195,13 +200,13 @@
 
       <h2>2. Summary</h2>
       <div class="card">
-        Qube is designed for calm, focused play directly <strong>on your device</strong> (<em>offline-first</em>), with no account, no login, no ads, no Advertising ID (<code>AD_ID</code>), and no collection of personal identity data.
+        Qube is designed for calm, focused play directly <strong>on your device</strong> (<em>offline-first</em>), with no account, no login, and no personal identity data collected on our servers. Limited ads (Google AdMob) and the optional <strong>Temporary Ad-Free Mode</strong> are powered solely by official Google services.
       </div>
       <ul>
         <li>The Game does not require an account or login.</li>
         <li>We do not ask for your name, email, phone number, address, photos, or other personal identifiers.</li>
-        <li>The Game currently <strong>displays no advertisements</strong> and does not collect Advertising ID (<code>AD_ID</code>) or Privacy Sandbox permissions (<code>ACCESS_ADSERVICES_*</code>).</li>
-        <li>We do not sell or share user data with any party.</li>
+        <li>The Game displays limited advertisements via <strong>Google AdMob</strong> (between-session interstitials &amp; opt-in rewarded ads to unlock 30-minute or 2-hour ad-free sessions), which may process Advertising ID (<code>AD_ID</code>) under Google's policies.</li>
+        <li>We do not sell personal user data to any party.</li>
       </ul>
 
       <h2>3. Information We Collect</h2>
@@ -212,36 +217,40 @@
         <li>Last selected 3D room and Qube theme.</li>
         <li>Language preference (Indonesian / English).</li>
         <li>Game settings: room background ambience (BGM), sound effects (SFX), 3D shadows, lighting effects, placement hints, and camera drag inversion (<em>Invert Orbit</em>).</li>
+        <li>Local remaining time for <strong>Temporary Ad-Free Mode</strong> and daily usage marker for the 2-hour ad-free pass.</li>
       </ul>
       <p>All 3D puzzle interactions (such as orbiting the camera, dragging wooden pieces, or rotating the cube) are processed purely in real time on your device and are never recorded or transmitted anywhere. Local data is completely removed when you uninstall the Game or clear its storage.</p>
-      <p><strong>Technical data processed by third-party services.</strong> In production release builds, <strong>Firebase</strong> (<code>firebase_core</code>) may process limited technical device information — such as device brand/model, OS version, app version, and IP address when a network connection is available — solely for service initialization, maintaining stability, and preventing abuse.</p>
+      <p><strong>Technical data processed by third-party services.</strong> In release builds, <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) and <strong>Firebase</strong> (<code>firebase_core</code>) may automatically process technical device information — such as Advertising ID (<code>AD_ID</code>), device brand/model, OS version, app version, ad interaction signals, and IP address when a network connection is available — solely for serving ads, preventing ad fraud, initializing services, and maintaining stability.</p>
 
       <h2>4. Permissions and How They Are Used</h2>
       <ul>
         <li><strong>Vibration / Haptics</strong> — used to provide subtle tactile feedback when selecting pieces, rotating the cube, dropping the cube onto the table, or placing a piece in the wrong slot.</li>
-        <li><strong>Internet Access</strong> — used when Google/Firebase initialization is active in production builds or when opening external links.</li>
+        <li><strong>Internet Access &amp; Advertising ID (<code>AD_ID</code>)</strong> — used by Google AdMob to load ads (including opt-in rewarded ads for Ad-Free Mode) and by Firebase Core for production service initialization.</li>
       </ul>
       <p>All 3D assets, textures, sound effects, and room ambience audio are bundled and played locally on your device. The Game does <strong>not</strong> access your camera, microphone, GPS location, contacts, photo gallery, shared external storage, or messages.</p>
 
       <h2>5. Third-Party Services</h2>
-      <p>In production builds, Qube includes the core Google/Firebase initialization SDK:</p>
+      <p>In production builds, Qube includes the following official Google SDKs:</p>
       <ul>
+        <li><strong>Google AdMob (Google Mobile Ads SDK)</strong> — serves between-session interstitials and opt-in rewarded ads to unlock Temporary Ad-Free sessions (30 minutes / 2 hours).</li>
         <li><strong>Firebase Core (Google)</strong> — provides core configuration and initialization for Google/Firebase services on Android/iOS.</li>
       </ul>
       <ul>
         <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>How Google Uses Advertising Data (AdMob): <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
         <li>Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
       </ul>
 
       <h2>6. How We Use Information</h2>
-      <p>Processed information is used solely to run the 3D puzzle game on your device, save your progress and audio/visual preferences locally, and maintain technical compatibility.</p>
+      <p>Processed information is used solely to run the 3D puzzle game on your device, save your progress and audio/visual preferences locally, display ads responsibly (including activating your chosen Ad-Free Mode), and maintain technical compatibility.</p>
 
       <h2>7. Storage and Security</h2>
-      <p>All level progress and game preferences are stored locally in your device's private storage. Network communication with third-party services (when enabled) uses encrypted connections (HTTPS). We strive to keep the Game secure, though no method of electronic storage or transmission is completely risk-free.</p>
+      <p>All level progress and game preferences are stored locally in your device's private storage. Network communication with third-party services (Google AdMob &amp; Firebase) uses encrypted connections (HTTPS). We strive to keep the Game secure, though no method of electronic storage or transmission is completely risk-free.</p>
 
       <h2>8. Your Choices and Rights</h2>
       <ul>
         <li><strong>Managing local settings</strong> — you can change language, background ambience, sound effects, shadows, lighting effects, hints, and camera drag direction at any time inside the Game's Settings menu.</li>
+        <li><strong>Managing ad personalization</strong> — you may reset or opt out of personalized Advertising ID at any time via your device settings (Android: <em>Settings &gt; Google &gt; Ads</em>; iOS: <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>).</li>
         <li><strong>Deleting local data</strong> — clear the App's storage in your device Settings or uninstall the Game to permanently remove all local progress and preferences.</li>
         <li><strong>Rights over personal data</strong> — under applicable laws (such as Indonesia's Personal Data Protection Law and the GDPR in Europe), you may request access to, correction of, or deletion of personal data. Because we do not store personal data on our servers, most preferences can be managed directly on the device, or you may contact us for assistance.</li>
       </ul>
@@ -249,7 +258,7 @@
       <h2>9. Children (Ages 13+)</h2>
       <p>Qube is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13:</p>
       <ul>
-        <li>The Game has no account registration, no user profiles, and no cross-app behavioral tracking.</li>
+        <li>The Game has no account registration and no user profiles.</li>
         <li>If you are a parent or guardian and believe a child under 13 has provided personal information to us, please contact us using the email address below so we can address it promptly.</li>
       </ul>
 
@@ -258,7 +267,7 @@
 
       <h2>11. Contact Us</h2>
       <p>If you, parents, or guardians have questions about this privacy policy, contact:</p>
-      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a><br />Web: <a href="https://devq.my.id/qube-privacy-policy/" target="_blank" rel="noopener">https://devq.my.id/qube-privacy-policy/</a></p>
     </section>
 
     <footer>
