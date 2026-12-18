@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi — Qube</title>
+  <style>
+    :root {
+      --bg: #faf5ec;
+      --fg: #4a3b2e;
+      --muted: #7b6b5c;
+      --accent: #c47b5a;
+      --accent-sage: #a8bfa0;
+      --accent-mustard: #d9a441;
+      --accent-slate: #8fa6b8;
+      --border: #e5d9c6;
+      --card: #f3ead9;
+      --pill-bg: #efe3d0;
+      --maxw: 820px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #151824;
+        --fg: #f5efe6;
+        --muted: #b0a99f;
+        --accent: #e08a6f;
+        --accent-sage: #a8bfa0;
+        --accent-mustard: #d9a441;
+        --accent-slate: #8fa6b8;
+        --border: #2a2f42;
+        --card: #1d2131;
+        --pill-bg: #24293d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.68;
+      font-size: 16px;
+    }
+    .palette-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 5px;
+      width: 100%;
+    }
+    .palette-bar span:nth-child(1) { background: var(--accent); }
+    .palette-bar span:nth-child(2) { background: var(--accent-sage); }
+    .palette-bar span:nth-child(3) { background: var(--accent-mustard); }
+    .palette-bar span:nth-child(4) { background: var(--accent-slate); }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 72px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 8px; }
+    .brand-row { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .brand-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 4px 11px; border-radius: 999px;
+      background: var(--accent); color: #fff;
+      font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .pkg-id { font-size: 0.84rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    h1 { font-size: 1.72rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+    h2 { font-size: 1.18rem; margin: 32px 0 8px; color: var(--accent); }
+    h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); font-weight: 600; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 15px 18px;
+      margin: 14px 0;
+    }
+    .lang-toggle {
+      display: inline-flex; gap: 0; border: 1px solid var(--border);
+      background: var(--pill-bg);
+      border-radius: 999px; overflow: hidden; margin-top: 14px;
+    }
+    .lang-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 7px 18px; font-size: 0.9rem; cursor: pointer; font-weight: 600;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .lang-toggle button.active { background: var(--accent); color: #fff; }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 16px; }
+    code { background: var(--card); border: 1px solid var(--border); padding: 1px 6px; border-radius: 6px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <div class="palette-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <span class="brand-badge">Qube 3D</span>
+        <span class="pkg-id">com.devq.qube_wooden_puzzle</span>
+      </div>
+      <h1 data-lang="id" class="visible">Kebijakan Privasi — Qube</h1>
+      <h1 data-lang="en">Privacy Policy — Qube</h1>
+      <p class="muted visible" data-lang="id">Terakhir diperbarui: 18 Desember 2026</p>
+      <p class="muted" data-lang="en">Last updated: December 18, 2026</p>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== BAHASA INDONESIA ===================== -->
+    <section data-lang="id" class="visible">
+      <h2>1. Pendahuluan</h2>
+      <p>Qube ("Game" atau "Aplikasi") adalah game puzzle kubus 3D modular kayu &amp; pastel bergaya Montessori yang menghadirkan 9 koleksi tipe Qube, 11 ruangan 3D interaktif, 6 mode permainan, serta ruang tutorial interaktif, mendukung Bahasa Indonesia dan Bahasa Inggris, dikembangkan oleh <strong>devQ</strong> ("kami"). Kebijakan Privasi ini menjelaskan informasi apa yang diproses saat Game digunakan, untuk apa informasi tersebut dipakai, serta perlindungan privasi yang kami terapkan. Dengan menggunakan Game, kamu (atau orang tua/wali) menyetujui kebijakan ini.</p>
+
+      <h2>2. Ringkasan</h2>
+      <div class="card">
+        Qube dirancang untuk dimainkan dengan tenang secara langsung <strong>di perangkat</strong> (<em>offline-first</em>), tanpa akun, tanpa login, tanpa iklan, tanpa Advertising ID (<code>AD_ID</code>), dan tanpa mengumpulkan data identitas pribadi pengguna.
+      </div>
+      <ul>
+        <li>Game tidak memerlukan akun atau login.</li>
+        <li>Kami tidak meminta nama, email, nomor telepon, alamat, foto, maupun identitas pribadi lainnya.</li>
+        <li>Game saat ini <strong>tidak menampilkan iklan</strong> dan tidak mengumpulkan Advertising ID (<code>AD_ID</code>) maupun izin Privacy Sandbox (<code>ACCESS_ADSERVICES_*</code>).</li>
+        <li>Kami tidak menjual atau membagikan data pengguna kepada pihak mana pun.</li>
+      </ul>
+
+      <h2>3. Informasi yang Kami Kumpulkan</h2>
+      <p><strong>Data yang kami kumpulkan sendiri.</strong> Kami tidak mengumpulkan atau menyimpan data pribadi pengguna di server milik kami. Karena tidak ada sistem akun atau login, kami tidak memiliki profil pengguna maupun riwayat pribadi.</p>
+      <p><strong>Data yang tersimpan secara lokal di perangkatmu.</strong> Game menyimpan progres dan preferensi secara lokal di penyimpanan privat perangkatmu (<code>SharedPreferences</code>), termasuk:</p>
+      <ul>
+        <li>Daftar mode permainan yang sudah diselesaikan.</li>
+        <li>Pilihan ruangan 3D dan tipe Qube terakhir yang dipilih.</li>
+        <li>Pilihan bahasa (Indonesia / Inggris).</li>
+        <li>Pengaturan permainan: status suara latar ruangan (BGM), efek suara (SFX), bayangan 3D, efek cahaya, petunjuk peletakan (<em>Hint</em>), dan arah geser kamera (<em>Invert Orbit</em>).</li>
+      </ul>
+      <p>Seluruh interaksi puzzle 3D (seperti memutar kamera, menggeser kepingan kayu, atau memutar kubus) diproses secara <em>real-time</em> di perangkat dan tidak pernah direkam maupun dikirim ke mana pun. Data lokal akan terhapus seluruhnya saat Game di-uninstall atau datanya dibersihkan.</p>
+      <p><strong>Data teknis yang diproses oleh layanan pihak ketiga.</strong> Pada build rilis produksi, layanan <strong>Firebase</strong> (<code>firebase_core</code>) dapat memproses informasi teknis perangkat secara terbatas — seperti merek/model perangkat, versi sistem operasi, versi aplikasi, dan alamat IP saat koneksi jaringan tersedia — semata-mata untuk inisialisasi layanan, menjaga stabilitas aplikasi, dan mencegah penyalahgunaan.</p>
+
+      <h2>4. Izin Aplikasi dan Penggunaannya</h2>
+      <ul>
+        <li><strong>Getaran / Haptik</strong> — digunakan untuk memberikan umpan balik sentuhan halus saat memilih kepingan, memutar kubus, menjatuhkan kubus ke meja, atau saat peletakan tidak sesuai.</li>
+        <li><strong>Akses Internet</strong> — digunakan bila inisialisasi layanan Google/Firebase aktif pada build produksi atau ketika pemain membuka tautan eksternal.</li>
+      </ul>
+      <p>Seluruh aset 3D, tekstur, dan efek suara/ambience ruangan dimuat dan diputar secara lokal di perangkat. Game <strong>tidak</strong> mengakses kamera, mikrofon, lokasi GPS, kontak, galeri foto, penyimpanan eksternal bersama, maupun pesanmu.</p>
+
+      <h2>5. Layanan Pihak Ketiga</h2>
+      <p>Pada build produksi, Qube menyertakan SDK inti resmi dari Google/Firebase:</p>
+      <ul>
+        <li><strong>Firebase Core (Google)</strong> — menyediakan konfigurasi dasar inisialisasi layanan Google/Firebase pada platform Android/iOS.</li>
+      </ul>
+      <ul>
+        <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Privasi dan Keamanan Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>6. Cara Kami Menggunakan Informasi</h2>
+      <p>Informasi yang diproses digunakan semata-mata untuk menjalankan permainan puzzle 3D di perangkat, menyimpan progres dan preferensi tampilan/audio milikmu secara lokal, serta menjaga kompatibilitas teknis aplikasi.</p>
+
+      <h2>7. Penyimpanan dan Keamanan</h2>
+      <p>Seluruh progres level dan pengaturan permainan disimpan secara lokal di penyimpanan privat perangkatmu. Komunikasi jaringan ke layanan pihak ketiga (bila aktif) menggunakan koneksi terenkripsi (HTTPS). Kami berupaya menjaga keamanan Game, namun tidak ada metode penyimpanan atau transmisi elektronik yang sepenuhnya bebas risiko.</p>
+
+      <h2>8. Pilihan dan Hakmu</h2>
+      <ul>
+        <li><strong>Mengelola pengaturan lokal</strong> — kamu dapat mengubah bahasa, audio latar, efek suara, bayangan, efek cahaya, hint, dan arah kamera kapan saja melalui menu Pengaturan di dalam Game.</li>
+        <li><strong>Menghapus data lokal</strong> — hapus data Aplikasi melalui Setelan perangkat atau uninstall Game untuk menghapus seluruh progres dan preferensi lokal yang tersimpan di perangkat.</li>
+        <li><strong>Hak atas data pribadi</strong> — sesuai hukum yang berlaku (seperti UU Pelindungan Data Pribadi di Indonesia dan GDPR di Eropa), kamu berhak meminta informasi, koreksi, atau penghapusan data. Karena kami tidak menyimpan data pribadi di server kami, sebagian besar pengaturan dapat langsung dikelola di perangkat, atau kamu dapat menghubungi kami untuk bantuan lebih lanjut.</li>
+      </ul>
+
+      <h2>9. Anak-anak (Usia 13+)</h2>
+      <p>Qube ditujukan untuk pengguna berusia <strong>13 tahun ke atas</strong>. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak di bawah 13 tahun:</p>
+      <ul>
+        <li>Game tidak menyediakan fitur pendaftaran akun, profil pengguna, maupun pelacakan perilaku lintas aplikasi.</li>
+        <li>Jika kamu adalah orang tua atau wali dan meyakini anak di bawah 13 tahun telah mengirimkan informasi pribadi kepada kami, segera hubungi kami melalui email di bawah ini agar kami dapat menindaklanjutinya dengan cepat.</li>
+      </ul>
+
+      <h2>10. Perubahan Kebijakan</h2>
+      <p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu untuk mencerminkan perubahan fitur atau regulasi. Versi terbaru akan selalu ditampilkan di halaman ini beserta tanggal pembaruannya. Dengan terus memakai Game setelah perubahan berlaku, kamu dianggap menyetujui kebijakan yang diperbarui.</p>
+
+      <h2>11. Hubungi Kami</h2>
+      <p>Jika kamu, orang tua, atau wali memiliki pertanyaan tentang kebijakan privasi ini, hubungi:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <section data-lang="en">
+      <h2>1. Introduction</h2>
+      <p>Qube ("Game" or "App") is a Montessori-inspired modular 3D wooden &amp; pastel puzzle cube game featuring 9 Qube themes, 11 interactive 3D rooms, 6 play modes, and an interactive tutorial room, supporting Indonesian and English, developed by <strong>devQ</strong> ("we"). This Privacy Policy explains what information is processed when the Game is used, how it is used, and the privacy safeguards we apply. By using the Game, you (or a parent/guardian) agree to this policy.</p>
+
+      <h2>2. Summary</h2>
+      <div class="card">
+        Qube is designed for calm, focused play directly <strong>on your device</strong> (<em>offline-first</em>), with no account, no login, no ads, no Advertising ID (<code>AD_ID</code>), and no collection of personal identity data.
+      </div>
+      <ul>
+        <li>The Game does not require an account or login.</li>
+        <li>We do not ask for your name, email, phone number, address, photos, or other personal identifiers.</li>
+        <li>The Game currently <strong>displays no advertisements</strong> and does not collect Advertising ID (<code>AD_ID</code>) or Privacy Sandbox permissions (<code>ACCESS_ADSERVICES_*</code>).</li>
+        <li>We do not sell or share user data with any party.</li>
+      </ul>
+
+      <h2>3. Information We Collect</h2>
+      <p><strong>Data we collect ourselves.</strong> We do not collect or store personal user data on our own servers. Because there is no account or login system, we maintain no user profiles or personal history.</p>
+      <p><strong>Data stored locally on your device.</strong> The Game saves progress and preferences locally in your device's private storage (<code>SharedPreferences</code>), including:</p>
+      <ul>
+        <li>List of completed game modes.</li>
+        <li>Last selected 3D room and Qube theme.</li>
+        <li>Language preference (Indonesian / English).</li>
+        <li>Game settings: room background ambience (BGM), sound effects (SFX), 3D shadows, lighting effects, placement hints, and camera drag inversion (<em>Invert Orbit</em>).</li>
+      </ul>
+      <p>All 3D puzzle interactions (such as orbiting the camera, dragging wooden pieces, or rotating the cube) are processed purely in real time on your device and are never recorded or transmitted anywhere. Local data is completely removed when you uninstall the Game or clear its storage.</p>
+      <p><strong>Technical data processed by third-party services.</strong> In production release builds, <strong>Firebase</strong> (<code>firebase_core</code>) may process limited technical device information — such as device brand/model, OS version, app version, and IP address when a network connection is available — solely for service initialization, maintaining stability, and preventing abuse.</p>
+
+      <h2>4. Permissions and How They Are Used</h2>
+      <ul>
+        <li><strong>Vibration / Haptics</strong> — used to provide subtle tactile feedback when selecting pieces, rotating the cube, dropping the cube onto the table, or placing a piece in the wrong slot.</li>
+        <li><strong>Internet Access</strong> — used when Google/Firebase initialization is active in production builds or when opening external links.</li>
+      </ul>
+      <p>All 3D assets, textures, sound effects, and room ambience audio are bundled and played locally on your device. The Game does <strong>not</strong> access your camera, microphone, GPS location, contacts, photo gallery, shared external storage, or messages.</p>
+
+      <h2>5. Third-Party Services</h2>
+      <p>In production builds, Qube includes the core Google/Firebase initialization SDK:</p>
+      <ul>
+        <li><strong>Firebase Core (Google)</strong> — provides core configuration and initialization for Google/Firebase services on Android/iOS.</li>
+      </ul>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>6. How We Use Information</h2>
+      <p>Processed information is used solely to run the 3D puzzle game on your device, save your progress and audio/visual preferences locally, and maintain technical compatibility.</p>
+
+      <h2>7. Storage and Security</h2>
+      <p>All level progress and game preferences are stored locally in your device's private storage. Network communication with third-party services (when enabled) uses encrypted connections (HTTPS). We strive to keep the Game secure, though no method of electronic storage or transmission is completely risk-free.</p>
+
+      <h2>8. Your Choices and Rights</h2>
+      <ul>
+        <li><strong>Managing local settings</strong> — you can change language, background ambience, sound effects, shadows, lighting effects, hints, and camera drag direction at any time inside the Game's Settings menu.</li>
+        <li><strong>Deleting local data</strong> — clear the App's storage in your device Settings or uninstall the Game to permanently remove all local progress and preferences.</li>
+        <li><strong>Rights over personal data</strong> — under applicable laws (such as Indonesia's Personal Data Protection Law and the GDPR in Europe), you may request access to, correction of, or deletion of personal data. Because we do not store personal data on our servers, most preferences can be managed directly on the device, or you may contact us for assistance.</li>
+      </ul>
+
+      <h2>9. Children (Ages 13+)</h2>
+      <p>Qube is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13:</p>
+      <ul>
+        <li>The Game has no account registration, no user profiles, and no cross-app behavioral tracking.</li>
+        <li>If you are a parent or guardian and believe a child under 13 has provided personal information to us, please contact us using the email address below so we can address it promptly.</li>
+      </ul>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this policy from time to time to reflect feature or regulatory changes. The latest version will always be shown on this page along with its update date. By continuing to use the Game after changes take effect, you accept the updated policy.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>If you, parents, or guardians have questions about this privacy policy, contact:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p class="muted visible" data-lang="id">© 2026 devQ — Qube. Game Puzzle Kubus 3D Modular.</p>
+      <p class="muted" data-lang="en">© 2026 devQ — Qube. Modular 3D Puzzle Cube Game.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.title = lang === 'en'
+        ? 'Privacy Policy — Qube'
+        : 'Kebijakan Privasi — Qube';
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (!(navigator.language || '').toLowerCase().startsWith('id')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
